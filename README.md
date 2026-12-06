@@ -1,6 +1,10 @@
 # Product design, software, and automation
 
-I design physical products and build software. My work spans mechanical design, CAD, and automation. I founded Manfacter, where I work on software that automates manufacturing workflows.
+I design physical products and build software. My work spans mechanical design, CAD, and automation.
+
+## Manfacter
+
+I founded Manfacter, where I work on software that automates manufacturing workflows.
 
 ## VERTEX 3D
 
