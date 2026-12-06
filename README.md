@@ -4,7 +4,7 @@ I build software for designing and making physical products. I'm a self-taught f
 
 ## Manfacter
 
-I co-founded Manfacter and lead it as CEO. We build an on-demand manufacturing platform that connects engineering teams with qualified manufacturers, automates quoting, and helps companies manage production.
+I founded Manfacter and lead it as CEO. We build an on-demand manufacturing platform that connects engineering teams with qualified manufacturers, automates quoting, and helps companies manage production.
 
 We're also developing **STUDIO**, an AI engineering tool that turns natural-language descriptions into 3D CAD models. It extends our work from sourcing and production into the design of the part itself. [Manfacter website](https://manfacter.com/en/about-manfacter/) · [CAD from text and sketches](https://es.linkedin.com/posts/manfacter_%F0%9D%97%9B%F0%9D%97%AE%F0%9D%97%B0%F0%9D%97%B2-%F0%9D%98%82%F0%9D%97%BB-%F0%9D%97%AE%F0%9D%97%BB%CC%83%F0%9D%97%BC-%F0%9D%97%BD%F0%9D%98%82%F0%9D%97%AF%F0%9D%97%B9%F0%9D%97%B6%F0%9D%97%B0%F0%9D%97%AE%F0%9D%97%BA%F0%9D%97%BC%F0%9D%98%80-activity-7447926910690430976-4nCq)
 
