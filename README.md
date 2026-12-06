@@ -17,18 +17,9 @@ We're also developing **STUDIO**, an AI engineering tool that turns natural-lang
 - Selected for TOP 101 Spain Up Nation, 2025. [ENISA](https://www.enisa.es/actualidad/noticia/?slug=reconocimientos-top-101-cantabria-706)
 - Winner of the C-Meet 3×2 Startup Challenge, 2024. [CEOE-CEPYME Cantabria](https://ceoecantabria.es/manfacter-se-impone-en-el-3x2-startup-challenge-de-c-meet/)
 
-## VERTEX 3D
+## VERTEX 3D (2020–2023)
 
-After working at Prusa Research, I founded VERTEX 3D in 2020 and took the VERTEX XL and VERTEX L printers from mechanical design and CAD through firmware, assembly, and international sales. That meant designing parts, preparing assembly guides, and supporting customers who used the machines. The designs and firmware are available in the public repositories.
-
-- [VERTEX XL](https://github.com/Vertex3dPrinters/VERTEX-XL) — printable parts, STEP models, and assembly guides in English and Spanish.
-- [VERTEX L](https://github.com/Vertex3dPrinters/VERTEX-L) — printable parts and editable CAD models.
-- [VERTEX firmware](https://github.com/Vertex3dPrinters/VERTEX-XL-L-Firmware) — firmware adapted from Prusa Firmware and Marlin, with source code and release history.
-
-**Selected recognition**
-
-- PROVIDER entrepreneurship award, 2021. [Tknika](https://tknika.eus/cont/fp-euskadi-y-beaz-entragan-los-ii-premios-provider-a-proyectos-empresariales-de-caracter-innovador-y-tecnologico/)
-- Urratsbat award in the technology category, 2023.
+After working at Prusa Research, I founded VERTEX 3D and took the VERTEX XL and L printers from CAD and firmware to assembly and international sales. VERTEX 3D won a PROVIDER award in 2021 and the Urratsbat technology award in 2023. [Public project files](https://github.com/Vertex3dPrinters) · [PROVIDER award](https://tknika.eus/cont/fp-euskadi-y-beaz-entragan-los-ii-premios-provider-a-proyectos-empresariales-de-caracter-innovador-y-tecnologico/)
 
 ## Additive Layers
 
