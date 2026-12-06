@@ -33,3 +33,5 @@ After working at Prusa Research, I founded VERTEX 3D in 2020 and took the VERTEX
 ## Additive Layers
 
 I also founded Additive Layers, an additive manufacturing service for architectural models and industrial prototypes. It gave me a direct view of the work involved in turning a digital design into a physical part.
+
+[View my full professional background on LinkedIn](https://www.linkedin.com/in/albertomanfacter/)
