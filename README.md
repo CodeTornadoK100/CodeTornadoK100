@@ -19,7 +19,7 @@ We're also developing **STUDIO**, an AI engineering tool that turns natural-lang
 
 ## VERTEX 3D
 
-I founded VERTEX 3D in 2020 and took the VERTEX XL and VERTEX L printers from mechanical design and CAD through firmware, assembly, and international sales. That meant designing parts, preparing assembly guides, and supporting customers who used the machines. The designs and firmware are available in the public repositories.
+After working at Prusa Research, I founded VERTEX 3D in 2020 and took the VERTEX XL and VERTEX L printers from mechanical design and CAD through firmware, assembly, and international sales. That meant designing parts, preparing assembly guides, and supporting customers who used the machines. The designs and firmware are available in the public repositories.
 
 - [VERTEX XL](https://github.com/Vertex3dPrinters/VERTEX-XL) — printable parts, STEP models, and assembly guides in English and Spanish.
 - [VERTEX L](https://github.com/Vertex3dPrinters/VERTEX-L) — printable parts and editable CAD models.
