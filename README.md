@@ -1,6 +1,8 @@
 # Product design, software, and manufacturing
 
-I build software for designing and making physical products. I'm a self-taught founder with a background in industrial design and additive manufacturing. At Prusa Research, I worked in technical support and product development. At the LEGO Group, I worked in additive manufacturing operations and project management.
+I build software for designing and making physical products. My goal is to digitize and automate the entire process, from engineering and manufacturing through to delivery.
+
+I'm a self-taught founder with a background in industrial design and additive manufacturing. At Prusa Research, I worked in technical support and product development. At the LEGO Group, I worked in additive manufacturing operations and project management.
 
 ## Manfacter
 
