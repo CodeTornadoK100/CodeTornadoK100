@@ -23,8 +23,4 @@ We're also developing **STUDIO**, an AI engineering tool that turns natural-lang
 
 After working at Prusa Research, I founded VERTEX 3D and took the VERTEX XL and L printers from CAD and firmware to assembly and international sales. VERTEX 3D won a PROVIDER award in 2021 and the Urratsbat technology award in 2023. [Public project files](https://github.com/Vertex3dPrinters) · [PROVIDER award](https://tknika.eus/cont/fp-euskadi-y-beaz-entragan-los-ii-premios-provider-a-proyectos-empresariales-de-caracter-innovador-y-tecnologico/)
 
-## Additive Layers
-
-I founded Additive Layers, a 3D printing service focused on producing architectural scale models and industrial prototypes.
-
 [View my full professional background on LinkedIn](https://www.linkedin.com/in/albertomanfacter/)
